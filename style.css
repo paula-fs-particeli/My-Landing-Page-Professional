@@ -1,0 +1,385 @@
+:root {
+    -gradient(to bottom, rgba(9, 9, 11, 0.8), rgba(9, 9, 11, 0.9)), url('sua-textura-fundo.jpg');
+    background-size: cover;
+}
+
+.competencias-card.highlight {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.1);
+}
+
+.competencias-card h3 {
+    color: var(--secondary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+:root {
+    --bg-dark: #09090b;
+    --primary-color: #7c3aed; /* Roxo vibrante */
+    --secondary-color: #06b6d4; /* Ciano para Dados */
+    --text-white: #f4f4f5;
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+/* Efeito de imagem/gradiente no fundo */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Substitua a URL abaixo pela sua imagem de fundo se desejar */
+    background: radial-gradient(circle at 80% 20%, #4a559e 0%, transparent 40%),
+                radial-gradient(circle at 10% 80%, #3e4f9c 0%, transparent 40%);
+    z-index: -1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 10%;
+    align-items: center;
+}
+
+.navbar .links a {
+    color: white;
+    text-decoration: none; /* Opcional: remove o sublinhado se desejar */
+}
+
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color))
+    -webkit-background-clip: text
+    -webkit-text-fill-color: transparent
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #a1a1aa;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+/* Estilo Glassmorphism para os Cards */
+.project-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+}
+
+.project-img {
+    width: 100%;       /* Faz a imagem ocupar toda a largura do card */
+    height: 200px;
+    object-fit: cover;      /* Mantém a proporção da imagem */
+    border-radius: 12px; /* Arredonda os cantos para combinar com o layout */
+    margin-bottom: 15px;    /* Cria um espaço em cima e embaixo da imagem */
+    display: block;    /* Garante que ela se comporte como um bloco isolado */
+}
+
+.card-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 4rem 10%;
+}
+
+.tags span {
+    background: rgba(124, 58, 237, 0.2);
+    color: #c4b5fd;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-right: 5px;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-right: 1rem;
+}
+
+/* Seção de Competências */
+.projects-section {
+    padding: 6rem 10%;
+    background-color: #1c2a41 ;
+    padding-left: 20px;
+    padding-top: 50px;
+}
+
+.competencias-section {
+    padding: 6rem 10%;
+    background-color: #1d243d;
+    padding-left: 20px;
+    padding-top: 50px;
+}
+
+.projects-section h2, .competencias-section h2 {
+    margin-top: 0;
+    margin-bottom: 30px; 
+    font-size: 2rem;
+    text-align: center;
+}
+
+.competencias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.competencias-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    padding: 2.5rem;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    /* Onde você pode inserir imagem de fundo sutil: */
+    background-image: linear
+}
+
+.competencias-card ul {
+    list-style: none;
+}
+
+.competencias-card ul li {
+    margin-bottom: 1rem;
+    color: #d4d4d8;
+    position: relative;
+    padding-left: 1.5rem;
+    line-height: 1.4;
+}
+
+.competencias-card ul li::before {
+    content: "▹";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+}
+
+/* Seção de Formação */
+.formacao-section {
+    background-color: #17273d;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+.formacao-section h2 {
+    margin-bottom: 60px; /* Centraliza igual ao container */
+    text-align: center; /* Garante que o texto comece na esquerda do bloco centralizado */
+    width: 100%;
+    font-size: 2rem;
+}
+
+.formacao-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.curso-item {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    text-align: left;
+    border-left: 3px solid var(--primary-color);
+    padding-left: 2rem;
+}
+
+.curso-item h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Container da Seção */
+.vaga-section {
+    padding: 4rem 10%;
+    display: flex;
+    justify-content: center;
+    background-color: #09090b; /* Fundo escuro profundo */
+}
+
+/* Card Principal (Parecido com a imagem) */
+.vaga-card {
+    background-color: #18181b; /* Cinza escuro do card */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px; /* Bordas bem arredondadas */
+    padding: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Texto à Esquerda */
+.vaga-texto h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.vaga-texto p {
+    color: #a1a1aa; /* Cinza claro para o subtítulo */
+    font-size: 1.1rem;
+}
+
+/* Botões à Direita */
+.vaga-botoes {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-contato-roxo {
+    background-color: #6366f1; /* Roxo vibrante da imagem */
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+.btn-contato-roxo:hover {
+    background-color: #4f46e5;
+    transform: translateY(-2px);
+}
+
+.btn-projetos-outline {
+    background: transparent;
+    color: white;
+    padding: 12px 24px;
+    border: 1px solid #3f3f46;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-projetos-outline:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: #71717a;
+}
+
+/* Responsividade para Celular */
+@media (max-width: 768px) {
+    .vaga-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+    
+    .vaga-botoes {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.cursos-section {
+    background-color: #243350;
+    padding-top: 80px;      /* Espaço para desencostar da seção de cima */
+    padding-bottom: 80px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+/* Garante que o título da nova seção também esteja centralizado */
+.cursos-section h2 {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto 40px auto;
+    max-width: 800px;
+}
+
+/* Se você quiser que os cursos livres fiquem lado a lado como a formação */
+.cursos-section .formacao-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.cursos-section .curso-item {
+    background-color: rgba(255, 255, 255, 0.03); /* Um leve brilho para separar do fundo */
+    border-radius: 8px;
+    padding: 25px;
+    transition: transform 0.3s ease;
+}
+
+.cursos-section .curso-item:hover {
+    transform: translateY(-5px); /* Efeito de flutuação ao passar o mouse */
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+:root {
+    --bg-dark: #0a192f;
+    --bg-light: #112240;
+    --neon-purple: #a020f0;
+    --neon-cyan: #64ffda;
+    --neon-green: #00ff7f;
+}
+
+/* Aplicação */
+.projects-section { background-color: var(--bg-dark); }
+.competencias-section { background-color: var(--bg-light); }
+.formacao-section { background-color: var(--bg-dark); }
+.cursos-section { background-color: var(--bg-light); }
